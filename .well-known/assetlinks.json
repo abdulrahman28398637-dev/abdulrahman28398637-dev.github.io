@@ -4,7 +4,7 @@
     "target": {
       "namespace": "android_app",
       "package_name": "io.github.abdulrahman28398637_dev.twa",
-      "sha256_cert_fingerprints": ["25:A4:85:B8:4D:97:50:CF:9F:95:9A:A7:C5:B3:F9:E4:54:40:20:53:FA:01:F7:9D:F7:FE:59:F3:52:17:7B:AC"]
+      "sha256_cert_fingerprints": ["0A:3E:DC:69:D4:CA:C6:03:09:69:E2:69:E8:59:05:84:D3:6B:CB:D0:A0:B4:4D:16:6F:D8:DB:FC:CF:CA:83:E0"]
     }
   }
 ]
